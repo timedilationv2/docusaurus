@@ -14,3 +14,8 @@ test('empty drafts cannot replace a notice',()=>{
  const empty={...initial,draft:'  '}
  assert.equal(publish(empty),empty)
 })
+import {plan} from './static/audio.mjs'
+test('30 minute sample',()=>assert.deepEqual(plan(1800,32768,4096),{audio:22500,capacity:2293,remaining:6172,chunks:1}))
+test('45 minute split',()=>assert.equal(plan(2700,32768,4096).chunks,2))
+test('exact fit and rounding',()=>{assert.equal(plan(2,25,0).remaining,0);assert.equal(plan(1,13,0).audio,13)})
+test('invalid and tiny budgets',()=>{assert.equal(plan(1,20,20),null);assert.equal(plan(1,12,0).chunks,null)})

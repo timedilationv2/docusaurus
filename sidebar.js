@@ -1,1 +1,1 @@
-module.exports={guide:['start','contract','design']}
+module.exports={guide:[{type:'category',label:'AI engineering',collapsed:false,items:['audio','method']},{type:'category',label:'Publishing',items:['start','contract','design']}]}

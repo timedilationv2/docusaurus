@@ -1,0 +1,20 @@
+---
+slug: /
+sidebar_label: Audio budget planner
+hide_table_of_contents: true
+---
+import Planner from '../Planner.jsx';
+
+# Will the recording fit?
+
+You have a 30-minute interview and want a summary with timestamps. Before sending the file, check whether the recording leaves enough room for your instructions and the answer.
+
+<Planner />
+
+## Try a longer interview
+
+Change the duration to **45 minutes**. With the sample budget, the audio alone needs about **33,750 tokens**. Keep the first 38 minutes together and send the last seven separately. That leaves a little margin on each request.
+
+For the second summary, tell the model that the clip starts at minute 38. Check that its timestamps refer to the full interview before combining the summaries.
+
+[How the estimate works and when to split earlier](./method.md)

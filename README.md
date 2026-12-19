@@ -1,4 +1,11 @@
-# Ember Field Guide
+# Field Notes · Arsalan Khan
+
+[Audio budget planner](docs/audio.mdx) · [Worked example and source](docs/method.md) · [React component](Planner.jsx) · [Calculation](static/audio.mjs)
+
+This Docusaurus site translates an NVIDIA research finding into a practical decision for developers processing interviews. It also includes a separate publishing simulation.
+
+## Ember Field Guide
+
 
 A Docusaurus documentation sample by Arsalan A. Khan. Edit a ferry notice, publish a correction and compare the two revisions. This branch contains the standalone guide. The upstream Docusaurus framework remains on main.
 

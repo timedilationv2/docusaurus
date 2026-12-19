@@ -3,3 +3,11 @@
 .markdown h1{letter-spacing:-.04em;font-weight:500}
 iframe{width:100%;border:0;height:390px}
 @media(max-width:620px){iframe{height:490px}}
+.planner{background:#102e36;color:#fff;padding:clamp(18px,4vw,34px);border-radius:16px;margin:24px 0}
+.planner small{color:#9de4d0;letter-spacing:.1em;font-weight:bold}
+.inputs{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;margin:22px 0}
+.inputs label{font-size:14px}
+.inputs input{display:block;width:100%;border:1px solid #65818a;background:#193e47;color:white;padding:10px;border-radius:6px;font-size:18px;margin-top:5px}
+.planner strong{font:clamp(24px,4vw,36px) Georgia}
+.meter{height:8px;background:#47626b;border-radius:6px;overflow:hidden;margin:16px 0}
+.meter div{height:100%;background:#ff986d}
