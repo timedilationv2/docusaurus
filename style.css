@@ -1,0 +1,5 @@
+:root{--ifm-color-primary:#aa3916;--ifm-heading-font-family:Georgia,serif;--ifm-line-height-base:1.75}
+[data-theme=dark]{--ifm-color-primary:#ffa078}
+.markdown h1{letter-spacing:-.04em;font-weight:500}
+iframe{width:100%;border:0;height:390px}
+@media(max-width:620px){iframe{height:490px}}

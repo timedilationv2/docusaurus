@@ -1,0 +1,22 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Westport • Service desk</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#192f36;background:#f6f3ed;font:16px/1.45 system-ui;border-radius:16px;padding:22px}label,small{display:block;font:bold 12px monospace;letter-spacing:1.6px;text-transform:uppercase}textarea{display:block;width:100%;font:inherit;padding:12px;margin:12px 0;border:1px solid #938e84;border-radius:7px;resize:vertical}button{padding:10px 16px;border:0;background:#b53913;color:white;font:bold 14px system-ui;border-radius:6px;cursor:pointer}button:disabled{background:#60696a;cursor:default}span{font-size:13px;margin-left:10px}article{margin-top:20px;padding:20px;background:#102e36;color:white;border-radius:10px;overflow-wrap:anywhere}small{color:#95dcca}p{font:24px/1.25 Georgia;margin:12px 0 0}
+</style>
+<label for="draft">01 / Editor’s draft</label><textarea id="draft" rows="2" maxlength="140"></textarea>
+<button disabled>Publish</button><span role="status"></span>
+<article aria-live="polite"><small></small><p></p></article>
+<script type="module">
+import {initial,publish} from './model.mjs'
+const [field,button,status,label,copy]=document.querySelectorAll('textarea,button,span,small,p')
+let state=initial
+field.value=state.draft
+function render(){
+ button.disabled=publish(state)===state
+ status.textContent=!state.draft.trim()?'Enter a notice':button.disabled?'Up to date':'Unpublished changes'
+ label.textContent='Passenger bulletin / Rev. '+state.revision
+ copy.textContent=state.live
+}
+field.oninput=()=>{state={...state,draft:field.value};render()}
+button.onclick=()=>{state=publish(state);render()}
+render()
+</script></html>
